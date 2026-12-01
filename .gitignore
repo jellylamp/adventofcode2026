@@ -1,0 +1,7 @@
+*/*.pytest_cache
+*/*pycache*
+*/input.txt
+*/example.txt
+.DS_Store
+.idea/
+adventofcode2026.code-workspace
